@@ -1,0 +1,6 @@
+faster-whisper==1.2.1
+av==16.1.0  # 17 이상은 faster-whisper 1.2.1과 호환되지 않음
+numpy==2.5.5
+sounddevice==0.5.6
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.29.0.40

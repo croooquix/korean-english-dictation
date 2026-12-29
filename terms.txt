@@ -1,0 +1,17 @@
+weight matrix
+SVD
+fine-tuning
+embedding
+Transformer
+PyTorch
+VS Code
+Codex
+ChatGPT
+GitHub
+API
+Riemann
+윈도우 H
+LLM
+GPT
+지재권
+개인화

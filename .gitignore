@@ -1,0 +1,6 @@
+# 내 목소리와 말한 내용은 공개하지 않는다
+errors/
+history/
+app.log
+.venv/
+__pycache__/
